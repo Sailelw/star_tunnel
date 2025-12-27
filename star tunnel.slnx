@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="star tunnel/star tunnel.vcxproj" Id="107f10c2-ca7c-4ca3-bc9b-e74fac8fd5d9" />
+</Solution>
